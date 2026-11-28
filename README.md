@@ -92,140 +92,140 @@ During my internship, I joined the Software Development Team and contributed to 
 <details open>
 <summary><h3>🏐 1. EVMS — Ethiopia Volleyball Management System</h3></summary>
 
-<div align="center">
-  <img src="assets/evms-dashboard.png" alt="EVMS Dashboard" width="90%" style="border-radius: 10px;" />
-  <br/>
-  <sub><i>Main dashboard with summary statistics, region map, and activity charts.</i></sub>
-</div>
-
-<br/>
-
-> A web platform for managing volleyball organizations, teams, players, competitions, and matches. It is a **modular monolith** made up of **11 main modules** and **3 cross-cutting modules**.
-
-**🎯 My Contribution:**
-- Full-stack development across the system's modules
-- Contributions to system architecture, database design, and UI/UX design
-
-<div align="center">
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-</div>
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <img src="assets/evms-dashboard.png" alt="EVMS Dashboard" width="100%" />
+      <br/>
+      <sub><i>Main dashboard with summary statistics, region map, and activity charts.</i></sub>
+    </td>
+    <td width="48%" valign="top">
+      <p>A web platform for managing volleyball organizations, teams, players, competitions, and matches. Built as a <b>modular monolith</b> with <b>11 main modules</b> and <b>3 cross-cutting modules</b>.</p>
+      <p><b>🎯 My Contribution:</b></p>
+      <ul>
+        <li>Full-stack development across the system's modules</li>
+        <li>Contributions to system architecture, database design, and UI/UX design</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 </details>
-
----
 
 <!-- PROJECT 2: Smart Agriculture -->
 <details open>
 <summary><h3>🌾 2. Smart Agriculture Oromia</h3></summary>
 
-<div align="center">
-  <img src="assets/smart-agriculture-signin.jpg" alt="Smart Agriculture Sign-in" width="90%" style="border-radius: 10px;" />
-  <br/>
-  <sub><i>OSDAVC Platform — Sign-in screen.</i></sub>
-</div>
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <img src="assets/smart-agriculture-demand-dashboard.png" alt="Smart Agriculture Demand Dashboard" width="100%" />
+      <br/>
+      <sub><i>Executive dashboard — Demand data, submission monitoring, and heatmap.</i></sub>
+    </td>
+    <td width="48%" valign="top">
+      <p>A <b>microservices-based platform</b> (13 services) that digitizes agricultural management in the Oromia region, focused on farmer and farmland data.</p>
+      <p><b>🎯 My Contribution:</b></p>
+      <ul>
+        <li>Full-stack development of the <b>Farmland Service</b> and <b>Farmer Service</b></li>
+        <li>Kafka-based event integration with other services</li>
+        <li>Unit and integration tests</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
 
-<br/>
-
-<div align="center">
-  <img src="assets/smart-agriculture-demand-dashboard.png" alt="Smart Agriculture Demand Dashboard" width="90%" style="border-radius: 10px;" />
-  <br/>
-  <sub><i>Executive dashboard — Demand data, submission monitoring, and heatmap.</i></sub>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="assets/smart-agriculture-seed-dashboard.png" alt="Smart Agriculture Seed Multiplication Dashboard" width="90%" style="border-radius: 10px;" />
-  <br/>
-  <sub><i>Executive dashboard — Seed multiplication, top multipliers, and production flow.</i></sub>
-</div>
-
-<br/>
-
-> A **microservices-based platform** (13 services) that digitizes agricultural management in the Oromia region, with a focus on farmer and farmland data.
-
-**🎯 My Contribution:**
-- Full-stack development of the **Farmland Service** and **Farmer Service**
-- Kafka-based integration with other services
-- Unit and integration tests
-
-<div align="center">
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
-
+<details>
+<summary><sub>📸 More Screenshots — Sign-In &amp; Seed Multiplication Dashboard</sub></summary>
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <img src="assets/smart-agriculture-signin.jpg" alt="Smart Agriculture Sign-in" width="100%" />
+      <br/>
+      <sub><i>OSDAVC Platform — Sign-in screen.</i></sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <img src="assets/smart-agriculture-seed-dashboard.png" alt="Smart Agriculture Seed Multiplication Dashboard" width="100%" />
+      <br/>
+      <sub><i>Executive dashboard — Seed multiplication &amp; production flow.</i></sub>
+    </td>
+  </tr>
+</table>
 </details>
 
----
+</details>
 
 <!-- PROJECT 3: RMS -->
 <details open>
 <summary><h3>📊 3. RMS — Reporting Management System</h3></summary>
 
-<div align="center">
-  <img src="assets/rms-signin.png" alt="RMS Sign-in" width="90%" style="border-radius: 10px;" />
-  <br/>
-  <sub><i>Sign-in screen of the Plan and Report Management System.</i></sub>
-</div>
-
-<br/>
-
-> A web system that digitizes **planning and reporting** across Zone, Woreda, and Kebele levels. It supports plan creation, allocation, report submission, aggregation, and report generation.
-
-**🎯 My Contribution:**
-- Full-stack development of planning, allocation, and reporting modules
-- Major role in the overall UI/UX design
-- Helped prepare the BRS and SRS documents
-
-<div align="center">
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-</div>
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <img src="assets/rms-signin.png" alt="RMS Sign-in" width="100%" />
+      <br/>
+      <sub><i>Sign-in screen of the Plan and Report Management System.</i></sub>
+    </td>
+    <td width="48%" valign="top">
+      <p>A web system that digitizes <b>planning and reporting</b> across Zone, Woreda, and Kebele levels—supporting plan creation, allocation, report submission, aggregation, and report generation.</p>
+      <p><b>🎯 My Contribution:</b></p>
+      <ul>
+        <li>Full-stack development of planning, allocation, and reporting modules</li>
+        <li>Major role in the overall UI/UX design</li>
+        <li>Helped prepare the BRS and SRS documents</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 </details>
-
----
 
 <!-- PROJECT 4: CMS -->
 <details open>
 <summary><h3>🏥 4. CMS — Clinic Management System</h3></summary>
 
-<div align="center">
-  <img src="assets/cms-dashboard.png" alt="CMS Dashboard" width="90%" style="border-radius: 10px;" />
-  <br/>
-  <sub><i>Clinic dashboard showing patient flow and the examination queue.</i></sub>
-</div>
-
-<br/>
-
-> A **modular web system** (12 modules) for managing general clinic operations, including patient visits, consultations, and reporting.
-
-**🎯 My Contribution:**
-- Full-stack development of **OPD (Outpatient Department)** service and the **Report Management** service
-- Fayda Auth SDK integration on the frontend
-
-<div align="center">
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-</div>
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <img src="assets/cms-dashboard.png" alt="CMS Dashboard" width="100%" />
+      <br/>
+      <sub><i>Clinic dashboard showing patient flow and the examination queue.</i></sub>
+    </td>
+    <td width="48%" valign="top">
+      <p>A <b>modular web system</b> (12 modules) for managing general clinic operations, including patient visits, consultations, and reporting.</p>
+      <p><b>🎯 My Contribution:</b></p>
+      <ul>
+        <li>Full-stack development of the <b>OPD (Outpatient Department)</b> service and <b>Report Management</b> service</li>
+        <li>Fayda Auth SDK integration on the frontend</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 </details>
 
@@ -238,31 +238,46 @@ During my internship, I joined the Software Development Team and contributed to 
 
 <br/>
 
-<!-- WHAT I GAINED -->
-## 📈 What I Gained
+<!-- SYSTEM DESIGN & CORE ENGINEERING SKILLS -->
+## 🧠 System Design & Core Software Engineering Skills
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-### 💻 Technical Skills
-- **Enterprise Application Development** — worked on real, multi-module systems with evolving stakeholder requirements
-- **Full-Stack Development** — built features end to end with Next.js and NestJS
-- **API Integration** — connected frontend to backend REST services, and services to each other through Kafka
-- **Database-Driven Applications** — worked with PostgreSQL across data-heavy workflows
+### 🏗️ System Design & Architecture
+- **Modular Monolith vs. Microservices** — worked inside both architectural styles: an 11-module (+3 cross-cutting) modular monolith in **EVMS**, a 12-module system in **CMS**, and a 13-service microservices platform in **Smart Agriculture Oromia**.
+- **Event-Driven Communication** — integrated independent services (**Farmland** and **Farmer** services) asynchronously using **Apache Kafka** rather than tight synchronous coupling.
+- **Database & Domain Modeling** — designed relational schemas in **PostgreSQL** for multi-level hierarchies (Zone → Woreda → Kebele in **RMS**) and data-heavy clinic and sports workflows.
+- **Auth & Cross-Cutting Integration** — integrated **Fayda Auth SDK** on the frontend in **CMS** and contributed to shared cross-cutting concerns.
 
 </td>
     <td width="50%" valign="top">
 
-### 🤝 Professional Skills
-- **Teamwork & Collaboration** — collaborated through Git and GitHub workflows
-- **Testing Discipline** — practiced unit, integration, API, and end-to-end testing
-- **System Design** — contributed to architecture and database design decisions
-- **Documentation** — helped prepare BRS and SRS documents
+### 💻 Core Software Engineering
+- **End-to-End TypeScript** — built type-safe full-stack features with **Next.js**, **React**, **TanStack Query**, **shadcn/ui**, and **NestJS**.
+- **Testing & Quality Discipline** — wrote unit and integration tests (**Jest**), end-to-end tests (**Playwright**), and verified REST endpoints (**Postman**).
+- **Requirements & Documentation** — translated real stakeholder needs into structured **BRS** (Business Requirements Specification) and **SRS** (Software Requirements Specification) documents in **RMS**.
+- **Team Delivery & Tooling** — collaborated using **Git/GitHub** workflows, **Docker** environments, and **Figma** for UI/UX design.
 
 </td>
   </tr>
 </table>
+
+<br/>
+
+<!-- APPLYING LEARNING IN REAL-WORLD PROJECTS -->
+## 🎓 Applying Academic Learning to Real-World Production
+
+> Bridging **Software Engineering** foundations from **AASTU** with enterprise delivery at **iDATA Technology Center PLC**:
+
+| University Foundation | Real-World Application During Internship |
+| :--- | :--- |
+| **Software Engineering & Requirements** | Co-authored **BRS** and **SRS** documents for **RMS** and adapted features as stakeholder requirements evolved. |
+| **Database Systems** | Applied normalization, relational modeling, and query workflows in **PostgreSQL** across all 4 systems. |
+| **System Architecture & Design** | Compared and implemented **modular monolith** boundaries (**EVMS**, **CMS**) and **Kafka-based microservices** (**Smart Agriculture**). |
+| **Software Testing & QA** | Turned testing theory into practice using **Jest** (unit/integration), **Playwright** (E2E), and **Postman** (API verification). |
+| **UI/UX & Web Engineering** | Designed user-centric interfaces in **Figma** and implemented accessible, responsive dashboards with **Next.js** and **shadcn/ui**. |
 
 <br/>
 
