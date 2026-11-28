@@ -128,7 +128,7 @@ During my internship, I joined the Software Development Team and contributed to 
     <td width="52%" valign="top">
       <img src="assets/smart-agriculture-demand-dashboard.png" alt="Smart Agriculture Demand Dashboard" width="100%" />
       <br/>
-      <sub><i>Executive dashboard — Demand data, submission monitoring, and heatmap.</i></sub>
+      <sub><i><b>Executive Dashboard (Demand)</b> — Demand data, submission monitoring, and heatmap.</i></sub>
     </td>
     <td width="48%" valign="top">
       <p>A <b>microservices-based platform</b> of <b>13 independent services</b> communicating via REST APIs and Apache Kafka, giving agricultural officers one place to manage farmers, farmland, and their relationships across Oromia.</p>
@@ -149,23 +149,25 @@ During my internship, I joined the Software Development Team and contributed to 
   </tr>
 </table>
 
-<details>
-<summary><sub>📸 More Screenshots — Sign-In &amp; Seed Multiplication Dashboard</sub></summary>
 <table>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <img src="assets/smart-agriculture-signin.jpg" alt="Smart Agriculture Sign-in" width="100%" />
-      <br/>
-      <sub><i>OSDAVC Platform — Sign-in screen.</i></sub>
-    </td>
-    <td width="50%" valign="top" align="center">
+    <td width="33.3%" valign="top" align="center">
       <img src="assets/smart-agriculture-seed-dashboard.png" alt="Smart Agriculture Seed Multiplication Dashboard" width="100%" />
       <br/>
-      <sub><i>Executive dashboard — Seed multiplication &amp; production flow.</i></sub>
+      <sub><i><b>Seed Multiplication</b> — Production flow &amp; multiplier analytics.</i></sub>
+    </td>
+    <td width="33.3%" valign="top" align="center">
+      <img src="assets/smart-agriculture-workspace.png" alt="Smart Agriculture Administrator Workspace" width="100%" />
+      <br/>
+      <sub><i><b>Admin Workspace</b> — Unified module hub across all services.</i></sub>
+    </td>
+    <td width="33.3%" valign="top" align="center">
+      <img src="assets/smart-agriculture-signin.jpg" alt="Smart Agriculture Sign-in" width="100%" />
+      <br/>
+      <sub><i><b>OSDAVC Sign-In</b> — Platform authentication portal.</i></sub>
     </td>
   </tr>
 </table>
-</details>
 
 </details>
 
