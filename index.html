@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Henok Dagne — iDATA Technology Internship</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.8.1/github-markdown-dark.min.css"
+  />
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background-color: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+    }
+
+    .page-container {
+      max-width: 980px;
+      margin: 0 auto;
+      background-color: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 40px 44px;
+    }
+
+    .markdown-body {
+      background-color: transparent;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .markdown-body img {
+      background-color: transparent;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .markdown-body details {
+      margin-bottom: 16px;
+    }
+
+    .markdown-body summary {
+      cursor: pointer;
+    }
+
+    .markdown-body summary h3 {
+      display: inline;
+    }
+
+    .markdown-body table {
+      display: table;
+      width: 100%;
+    }
+
+    .loading-state,
+    .error-state {
+      text-align: center;
+      padding: 48px 16px;
+      color: #8b949e;
+      font-size: 15px;
+    }
+
+    .error-state a {
+      color: #58a6ff;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 16px 8px 40px;
+      }
+
+      .page-container {
+        padding: 24px 18px;
+        border-radius: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-container">
+    <article id="content" class="markdown-body">
+      <div class="loading-state">Loading README...</div>
+    </article>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script>
+    async function renderReadme() {
+      const container = document.getElementById("content");
+      try {
+        const response = await fetch("./README.md", { cache: "no-cache" });
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
+        const markdown = await response.text();
+        marked.setOptions({
+          gfm: true,
+          breaks: false,
+        });
+        container.innerHTML = marked.parse(markdown);
+      } catch (err) {
+        container.innerHTML = `
+          <div class="error-state">
+            <p>Could not load <code>README.md</code> (${err.message}).</p>
+            <p>If you opened this file directly with <code>file://</code>, serve it over HTTP or view it via GitHub Pages.</p>
+          </div>
+        `;
+      }
+    }
+
+    renderReadme();
+  </script>
+</body>
+</html>
