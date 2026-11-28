@@ -19,15 +19,15 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID">
+<a href="https://www.linkedin.com/in/henok-dagne-0b7a112a3/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 &nbsp;
-<a href="https://YOUR-PORTFOLIO-URL">
+<a href="https://henokdagne.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 &nbsp;
-<a href="mailto:YOUR-EMAIL@example.com">
+<a href="mailto:henokdagne19@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
@@ -318,15 +318,15 @@ During my internship, I joined the Software Development Team and contributed to 
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID">
+<a href="https://www.linkedin.com/in/henok-dagne-0b7a112a3/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 &nbsp;
-<a href="https://YOUR-PORTFOLIO-URL">
+<a href="https://henokdagne.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 &nbsp;
-<a href="mailto:YOUR-EMAIL@example.com">
+<a href="mailto:henokdagne19@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
