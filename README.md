@@ -100,11 +100,12 @@ During my internship, I joined the Software Development Team and contributed to 
       <sub><i>Main dashboard with summary statistics, region map, and activity charts.</i></sub>
     </td>
     <td width="48%" valign="top">
-      <p>A web platform for managing volleyball organizations, teams, players, competitions, and matches. Built as a <b>modular monolith</b> with <b>11 main modules</b> and <b>3 cross-cutting modules</b>.</p>
+      <p>A centralized, role-based web platform managing volleyball in Ethiopia—organizations, users, teams, players, competitions, matches, and records—replacing manual administrative work. Built as a <b>modular monolith</b> with <b>11 main modules</b> and <b>3 cross-cutting modules</b>.</p>
       <p><b>🎯 My Contribution:</b></p>
       <ul>
-        <li>Full-stack development across the system's modules</li>
-        <li>Contributions to system architecture, database design, and UI/UX design</li>
+        <li>Full-stack development across modules, contributing to system architecture, database design, and overall UI/UX</li>
+        <li>Built the <b>Authentication &amp; Authorization</b>, <b>Coach</b>, <b>Referee</b>, <b>Training</b>, <b>Competition</b>, <b>Match</b>, and <b>Venue</b> modules</li>
+        <li>Implemented server-side and client-side filtering and pagination for large data tables</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
@@ -130,12 +131,12 @@ During my internship, I joined the Software Development Team and contributed to 
       <sub><i>Executive dashboard — Demand data, submission monitoring, and heatmap.</i></sub>
     </td>
     <td width="48%" valign="top">
-      <p>A <b>microservices-based platform</b> (13 services) that digitizes agricultural management in the Oromia region, focused on farmer and farmland data.</p>
+      <p>A <b>microservices-based platform</b> of <b>13 independent services</b> communicating via REST APIs and Apache Kafka, giving agricultural officers one place to manage farmers, farmland, and their relationships across Oromia.</p>
       <p><b>🎯 My Contribution:</b></p>
       <ul>
-        <li>Full-stack development of the <b>Farmland Service</b> and <b>Farmer Service</b></li>
-        <li>Kafka-based event integration with other services</li>
-        <li>Unit and integration tests</li>
+        <li>Built 2 of the 13 services end-to-end—<b>Farmer Service</b> and <b>Farmland Service</b>—across NestJS, Next.js, database schema, and APIs</li>
+        <li>Integrated both services with the wider platform via <b>Apache Kafka</b></li>
+        <li>Wrote unit and integration tests for both services</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
@@ -180,12 +181,12 @@ During my internship, I joined the Software Development Team and contributed to 
       <sub><i>Sign-in screen of the Plan and Report Management System.</i></sub>
     </td>
     <td width="48%" valign="top">
-      <p>A web system that digitizes <b>planning and reporting</b> across Zone, Woreda, and Kebele levels—supporting plan creation, allocation, report submission, aggregation, and report generation.</p>
+      <p>A role-based web system digitizing annual and quarterly planning and reporting across <b>Zone</b>, <b>Woreda</b>, and <b>Kebele</b> organizational levels—handling plan allocation, submission, approval, and upward aggregation.</p>
       <p><b>🎯 My Contribution:</b></p>
       <ul>
-        <li>Full-stack development of planning, allocation, and reporting modules</li>
-        <li>Major role in the overall UI/UX design</li>
-        <li>Helped prepare the BRS and SRS documents</li>
+        <li>Full-stack development of the <b>planning, allocation, and reporting</b> services and modules</li>
+        <li>Implemented <b>top-down plan allocation</b> and <b>bottom-up report aggregation</b> across the hierarchy</li>
+        <li>Major role in overall UI/UX design; analyzed the existing system and helped prepare the <b>BRS</b> and <b>SRS</b> documents</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
@@ -211,11 +212,12 @@ During my internship, I joined the Software Development Team and contributed to 
       <sub><i>Clinic dashboard showing patient flow and the examination queue.</i></sub>
     </td>
     <td width="48%" valign="top">
-      <p>A <b>modular web system</b> (12 modules) for managing general clinic operations, including patient visits, consultations, and reporting.</p>
+      <p>A <b>modular web system</b> (12 modules) managing general clinic operations—patient visits, triage, consultations, diagnosis, treatment plans, lab requests, payments, and reports—with strict role-based access to patient data.</p>
       <p><b>🎯 My Contribution:</b></p>
       <ul>
-        <li>Full-stack development of the <b>OPD (Outpatient Department)</b> service and <b>Report Management</b> service</li>
-        <li>Fayda Auth SDK integration on the frontend</li>
+        <li>Built the <b>OPD (Outpatient Department)</b> service: consultation workflows, triage integration, diagnosis, treatment plans, and waiting queues</li>
+        <li>Built the <b>Report Management</b> service for operational reports</li>
+        <li>Integrated the <b>Fayda Auth SDK</b> on the frontend</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
